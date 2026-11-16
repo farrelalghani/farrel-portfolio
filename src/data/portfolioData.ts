@@ -115,25 +115,23 @@ export const getPortfolioData = (lang: Language = 'id') => {
     {
       id: 'sinar-mulia',
       company: 'PT. Sinar Mulia Plasindo Lestari',
-      role: isEn ? 'Intern Full-Stack Developer' : 'Intern Full-Stack Developer',
+      role: isEn ? 'Intern UI/UX & Front-End Developer' : 'Intern UI/UX & Front-End Developer',
       period: isEn ? 'Sep 2025 – Nov 2025' : 'Sep 2025 – Nov 2025',
       location: 'Bandung, Indonesia',
       type: isEn ? 'Corporate Internship' : 'Magang Perusahaan',
       repositoryUrl: 'https://github.com/ryanmhildan/koperasi-pos',
       description: isEn
         ? [
-            'Developed an integrated Point of Sale (POS) cooperative web platform alongside internal IT teams using Laravel 11, Livewire, and Tailwind CSS.',
-            'Enforced granular role-based access control via Spatie Laravel Permission to segregate permissions across executives, cashiers, and cooperative members.',
-            'Engineered a reactive cashier checkout interface without page reloads, accelerating daily sales logging and member record maintenance.',
-            'Standardized transaction data flows and centralized inventory reporting.',
+            'Designed and engineered responsive user interfaces (UI) for the integrated Point of Sale (POS) cooperative web platform using Tailwind CSS, ensuring optimal cross-device usability.',
+            'Built dynamic, zero-reload reactive checkout interface components using Livewire, accelerating cashier transaction workflows and cashier operational efficiency (UX).',
+            'Collaborated with internal IT teams to design user-centric layouts and interaction flows tailored for cooperative executives, cashiers, and members.',
           ]
         : [
-            'Mengembangkan website Koperasi Terpadu berbasis Point of Sale (POS) bersama tim IT menggunakan Laravel 11, Livewire, dan Tailwind CSS.',
-            'Menerapkan manajemen hak akses multi-peran dengan paket Spatie Laravel Permission agar pengurus, kasir, dan anggota memiliki wewenang yang terpisah dan aman.',
-            'Membangun antarmuka transaksi kasir yang reaktif tanpa reload halaman lewat komponen Livewire, serta merapikan alur data penjualan dan keanggotaan koperasi.',
-            'Mengimplementasikan standarisasi alur data transaksi dan pelaporan inventaris barang secara terpusat.',
+            'Merancang dan mengembangkan antarmuka pengguna (UI) website Koperasi Terpadu berbasis Point of Sale (POS) yang responsif menggunakan Tailwind CSS, memastikan kenyamanan visual di berbagai perangkat.',
+            'Membangun komponen antarmuka transaksi yang dinamis dan reaktif tanpa reload halaman menggunakan Livewire, sehingga mempercepat proses operasional kasir (UX).',
+            'Berkolaborasi dengan tim IT untuk merancang tata letak (layout) dan alur interaksi (user flow) yang disesuaikan secara khusus untuk wewenang pengurus, kasir, dan anggota koperasi.',
           ],
-      skills: ['Laravel 11', 'Livewire', 'Spatie Permission (RBAC)', 'Tailwind CSS', 'POS Architecture', 'Git Collaboration'],
+      skills: ['UI/UX Design', 'Tailwind CSS', 'Livewire', 'User Flow', 'Laravel 11', 'Responsive Design'],
     },
   ];
 
@@ -317,7 +315,7 @@ export const getPortfolioData = (lang: Language = 'id') => {
       categoryLabel: isEn ? 'Full-Stack Web' : 'Full-Stack Web',
       image: '/projects/koperasi-pos.png',
       period: isEn ? 'Corporate Internship · 2025' : 'Internship · 2025',
-      role: 'Full-Stack Developer',
+      role: 'UI/UX & Front-End Developer',
       githubUrl: 'https://github.com/ryanmhildan/koperasi-pos',
       liveUrl: 'https://github.com/ryanmhildan/koperasi-pos',
       featured: true,
