@@ -15,7 +15,7 @@ import { useLanguage } from '@/context/LanguageContext';
 import { GithubIcon } from '@/components/ui/social-icons';
 import { TechIcon } from '@/components/ui/tech-icons';
 
-type FilterCategory = 'all' | 'ar-3d' | 'fullstack';
+type FilterCategory = 'all' | 'ar-3d' | 'fullstack' | 'desktop';
 
 export const ProjectsSection = () => {
   const { language, t } = useLanguage();
@@ -35,6 +35,11 @@ export const ProjectsSection = () => {
       key: 'fullstack',
       label: 'Full-Stack Web',
       count: projects.filter((p) => p.category === 'fullstack').length,
+    },
+    {
+      key: 'desktop',
+      label: 'Desktop & Systems',
+      count: projects.filter((p) => p.category === 'desktop').length,
     },
   ];
 

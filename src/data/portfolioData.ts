@@ -4,7 +4,7 @@ export interface Project {
   id: string;
   title: string;
   subtitle: string;
-  category: 'ar-3d' | 'fullstack' | 'ai-ml';
+  category: 'ar-3d' | 'fullstack' | 'desktop' | 'ai-ml';
   categoryLabel: string;
   image: string;
   description: string;
@@ -304,6 +304,46 @@ export const getPortfolioData = (lang: Language = 'id') => {
             'Manajemen kalender check-in/check-out anti-bentrok dengan locking session',
           ],
       techStack: ['Laravel', 'Livewire', 'Xendit REST API', 'MySQL', 'Tailwind CSS', 'Chart.js'],
+    },
+    {
+      id: 'clearcue-teleprompter',
+      title: 'ClearCue Teleprompter',
+      subtitle: isEn
+        ? 'Privacy-First Floating Desktop Teleprompter (Invisible to Screen Capture)'
+        : 'Teleprompter Desktop Mengambang Privacy-First (Anti-Rekam Screen Share)',
+      category: 'desktop',
+      categoryLabel: isEn ? 'Desktop & Systems' : 'Desktop & Systems',
+      image: '/projects/clearcue-teleprompter.png',
+      period: isEn ? 'Desktop Engineering · 2026' : 'Desktop Engineering · 2026',
+      role: 'Desktop & Systems Engineer',
+      featured: true,
+      githubUrl: 'https://github.com/farrelalghani/clearcue-teleprompter',
+      liveUrl: undefined,
+      description: isEn
+        ? 'Minimalist floating desktop teleprompter engineered with Electron 33, React, and strict TypeScript for Windows and macOS. Positions speaking notes beneath the webcam while remaining invisible to Zoom/Meet/OBS screen captures and never stealing focus from slides.'
+        : 'Aplikasi teleprompter desktop minimalis berbasis Electron 33, React, dan TypeScript untuk Windows & macOS. Menampilkan catatan presentasi tepat di bawah kamera tanpa ikut terekam saat screen sharing (Zoom/Meet/OBS) dan tanpa mencuri fokus dari jendela presentasi.',
+      detailedDescription: isEn
+        ? 'Built with hardened Electron multi-process isolation (sandbox, contextIsolation, typed ContextBridge IPC). By invoking OS-level display protection (Win32 SetWindowDisplayAffinity WDA_EXCLUDEFROMCAPTURE on Windows and NSWindow.sharingType on macOS) alongside click-through Presenter Mode (setIgnoreMouseEvents & setFocusable(false)), presenters maintain natural eye contact without leaking notes to audiences.'
+        : 'Dirancang dengan arsitektur keamanan multi-proses Electron yang ketat (sandbox, contextIsolation, dan typed ContextBridge IPC). Mengintegrasikan proteksi layar tingkat OS (Win32 WDA_EXCLUDEFROMCAPTURE pada Windows dan NSWindow.sharingType pada macOS) serta Presenter Mode click-through non-focus-stealing, sehingga presenter dapat membaca naskah alami di bawah webcam tanpa mengganggu kontrol slide maupun bocor ke rekaman layar.',
+      metrics: [
+        { label: 'Scroll Engine', value: '60+ FPS rAF' },
+        { label: 'Privacy Shield', value: 'OS Capture Exclusion' },
+        { label: isEn ? 'Platform' : 'Platform', value: 'Win & macOS (.exe/.dmg)' },
+      ],
+      highlights: isEn
+        ? [
+            'OS-level Privacy Shield (setContentProtection / WDA_EXCLUDEFROMCAPTURE) hidden from Zoom, Meet, Teams & OBS',
+            'Dual Interaction Mode: draggable Edit Mode and click-through non-focus-stealing Presenter Mode',
+            'Subpixel 60fps+ requestAnimationFrame auto-scroll engine with global keyboard shortcuts & system tray',
+            'Multi-script Markdown editor with offline persistence powered by Zustand & electron-store',
+          ]
+        : [
+            'Privacy Shield tingkat OS (setContentProtection / WDA_EXCLUDEFROMCAPTURE) tersembunyi dari Zoom, Meet, Teams & OBS',
+            'Mode Ganda: Edit Mode interaktif dan Presenter Mode click-through tanpa mencuri fokus keyboard/mouse',
+            'Mesin auto-scroll subpixel 60+ FPS (requestAnimationFrame) lengkap dengan global shortcuts & system tray',
+            'Editor naskah Markdown multi-skrip dengan penyimpanan lokal persisten via Zustand & electron-store',
+          ],
+      techStack: ['Electron', 'React', 'TypeScript', 'Tailwind CSS', 'Zustand', 'Win32 API'],
     },
     {
       id: 'koperasi-pos',

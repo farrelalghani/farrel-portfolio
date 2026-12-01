@@ -106,6 +106,42 @@ export const TechIcon: React.FC<TechIconProps> = ({ name, className = 'h-4 w-4' 
     );
   }
 
+  // Electron
+  if (normalized.includes('electron')) {
+    return (
+      <svg className={className} viewBox="0 0 24 24" fill="none">
+        <ellipse cx="12" cy="12" rx="9" ry="3.8" stroke="#9FEAF9" strokeWidth="1.4" transform="rotate(30 12 12)" />
+        <ellipse cx="12" cy="12" rx="9" ry="3.8" stroke="#9FEAF9" strokeWidth="1.4" transform="rotate(90 12 12)" />
+        <ellipse cx="12" cy="12" rx="9" ry="3.8" stroke="#9FEAF9" strokeWidth="1.4" transform="rotate(150 12 12)" />
+        <circle cx="12" cy="12" r="1.8" fill="#47848F" />
+        <circle cx="19.8" cy="16.5" r="1.1" fill="#9FEAF9" />
+        <circle cx="4.2" cy="16.5" r="1.1" fill="#9FEAF9" />
+        <circle cx="12" cy="3" r="1.1" fill="#9FEAF9" />
+      </svg>
+    );
+  }
+
+  // Zustand
+  if (normalized.includes('zustand')) {
+    return (
+      <svg className={className} viewBox="0 0 24 24" fill="none" stroke="#F59E0B" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
+        <circle cx="12" cy="12" r="8" />
+        <circle cx="9.5" cy="10.5" r="1" fill="#F59E0B" />
+        <circle cx="14.5" cy="10.5" r="1" fill="#F59E0B" />
+        <path d="M9.5 14.5c1 .8 4 .8 5 0" />
+      </svg>
+    );
+  }
+
+  // Win32 / OS Security / Privacy
+  if (normalized.includes('win32') || normalized.includes('contextbridge')) {
+    return (
+      <svg className={className} viewBox="0 0 24 24" fill="none">
+        <path d="M3 5.5L10.5 4.4V11.5H3V5.5ZM11.5 4.2L21 2.8V11.5H11.5V4.2ZM3 12.5H10.5V19.6L3 18.5V12.5ZM11.5 12.5H21V21.2L11.5 19.8V12.5Z" fill="#0078D4" />
+      </svg>
+    );
+  }
+
   // React
   if (normalized.includes('react')) {
     return (

@@ -139,7 +139,7 @@ export const translationsMap: Record<Language, Translations> = {
     projects: {
       sectionTag: '03 / PROYEK TEKNIS',
       heading: 'Karya Pilihan',
-      subheading: 'Augmented Reality, Web Full-Stack, dan spatial computing interaktif',
+      subheading: 'Augmented Reality, Web Full-Stack, Desktop Systems, dan spatial computing interaktif',
       allTab: 'Semua Proyek',
       searchPlaceholder: 'Cari proyek atau stack...',
       noResults: 'Tidak ada proyek yang sesuai dengan kata kunci',
@@ -235,7 +235,7 @@ export const translationsMap: Record<Language, Translations> = {
     projects: {
       sectionTag: '03 / TECHNICAL PROJECTS',
       heading: 'Selected Works',
-      subheading: 'Augmented Reality, Full-Stack Web, and interactive spatial computing',
+      subheading: 'Augmented Reality, Full-Stack Web, Desktop Systems, and interactive spatial computing',
       allTab: 'All Projects',
       searchPlaceholder: 'Search projects or tech stack...',
       noResults: 'No projects found matching keyword',
