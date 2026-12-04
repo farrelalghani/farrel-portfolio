@@ -368,20 +368,20 @@ export const getPortfolioData = (lang: Language = 'id') => {
       metrics: [
         { label: 'Framework', value: 'Laravel 11 + Livewire' },
         { label: 'Access Control', value: 'Spatie RBAC Multi-Role' },
-        { label: isEn ? 'Open Source' : 'Open Source', value: isEn ? 'Available on GitHub' : 'Tersedia di GitHub' },
+        { label: isEn ? 'Modules' : 'Modul Terpadu', value: 'POS, GRN & Koperasi' },
       ],
       highlights: isEn
         ? [
-            'Multi-role RBAC (Board, Cashier, Member) via Spatie Laravel Permission',
-            'High-speed cashier checkout with zero page reloads via reactive Livewire',
-            'Automated member dividend (SHU), discount calculations, and transaction ledgers',
-            'Centralized inventory tracking for inbound and outbound retail goods',
+            'Multi-role RBAC (Admin, Cashier, Member) via Spatie Laravel Permission',
+            'High-speed reactive POS checkout with zero page reloads via Livewire and Cash Drawer shift tracking',
+            'Integrated cooperative member savings (Simpanan), loans (Pinjaman), and installment ledgers',
+            'Goods Receipt Notes (GRN), multi-location stock tracking, and pricing/discount management',
           ]
         : [
-            'Multi-role RBAC (Pengurus, Kasir, Anggota) via Spatie Laravel Permission',
-            'Proses checkout reaktif tanpa reload halaman dengan Livewire',
-            'Kalkulasi diskon anggota, sisa hasil usaha (SHU), dan riwayat mutasi otomatis',
-            'Pencatatan inventori stok barang keluar/masuk secara terpusat',
+            'Multi-role RBAC (Admin, Kasir, Anggota) via Spatie Laravel Permission',
+            'Proses checkout POS reaktif tanpa reload halaman dengan Livewire dan pencatatan shift Cash Drawer',
+            'Manajemen simpanan, pinjaman, dan pembayaran angsuran anggota terintegrasi',
+            'Penerimaan barang (GRN), pelacakan stok per lokasi, dan manajemen harga serta diskon',
           ],
       techStack: ['Laravel 11', 'Livewire', 'Spatie Permission', 'Tailwind CSS', 'MySQL', 'Alpine.js'],
     },
@@ -396,78 +396,77 @@ export const getPortfolioData = (lang: Language = 'id') => {
       skills: [
         { name: 'PHP', level: 'Advanced' },
         { name: 'JavaScript (ES6+)', level: 'Advanced' },
-        { name: 'TypeScript', level: 'Intermediate' },
         { name: 'Python', level: 'Intermediate' },
         { name: 'C# (Unity)', level: 'Intermediate' },
-        { name: 'HTML5 & CSS3', level: 'Advanced' },
+        { name: 'TypeScript', level: 'Intermediate' },
       ],
     },
     {
-      category: isEn ? 'Web & Full-Stack Frameworks' : 'Web & Full-Stack Frameworks',
+      category: 'Frontend & Styling',
       description: isEn
-        ? 'Modern, reactive, and scalable web application architectures'
-        : 'Arsitektur aplikasi web modern, reaktif, dan skalabel',
+        ? 'Modern, reactive web interfaces and cross-platform desktop UI architectures'
+        : 'Antarmuka web modern, reaktif, serta aplikasi desktop lintas platform',
+      skills: [
+        { name: 'HTML5 & CSS3', level: 'Advanced' },
+        { name: 'Tailwind CSS', level: 'Advanced' },
+        { name: 'Livewire & Volt', level: 'Advanced' },
+        { name: 'Vite', level: 'Advanced' },
+        { name: 'React', level: 'Intermediate' },
+        { name: 'Electron (Desktop)', level: 'Intermediate' },
+      ],
+    },
+    {
+      category: isEn ? 'Backend, Database & Integrations' : 'Backend, Database & Integrasi',
+      description: isEn
+        ? 'Scalable MVC architectures, relational databases, RESTful APIs, and automated payment gateways'
+        : 'Arsitektur MVC, database relasional, RESTful API, dan integrasi payment gateway',
       skills: [
         { name: 'Laravel (MVC)', level: 'Advanced' },
-        { name: 'Livewire & Volt', level: 'Advanced' },
-        { name: 'Tailwind CSS', level: 'Advanced' },
-        { name: 'React', level: 'Intermediate' },
-        { name: 'Vite', level: 'Advanced' },
-        { name: 'RESTful API Architecture', level: 'Advanced' },
+        { name: 'RESTful APIs', level: 'Advanced' },
+        { name: 'MySQL', level: 'Advanced' },
+        { name: 'PostgreSQL', level: 'Intermediate' },
+        { name: 'Payment Gateway (Xendit)', level: 'Advanced' },
+        { name: 'Spatie Permission (RBAC)', level: 'Advanced' },
       ],
     },
     {
-      category: isEn ? 'Augmented Reality & 3D Spatial' : 'Augmented Reality & 3D',
+      category: isEn ? 'AR, 3D & Computer Vision' : 'AR, 3D & Computer Vision',
       description: isEn
         ? 'Spatial computing, real-time hand gesture recognition, and interactive 3D modeling'
         : 'Pengembangan spatial computing, deteksi gestur, dan visualisasi 3D',
       skills: [
         { name: 'Unity 3D', level: 'Advanced' },
-        { name: 'Vuforia Engine (Marker Tracking)', level: 'Advanced' },
-        { name: 'Three.js (WebAR / WebGL)', level: 'Intermediate' },
+        { name: 'Vuforia Engine', level: 'Advanced' },
+        { name: 'Three.js', level: 'Intermediate' },
         { name: 'MediaPipe Hand Landmarker', level: 'Intermediate' },
-        { name: 'Blender (3D Modeling & UV)', level: 'Intermediate' },
-        { name: 'Computer Vision (OpenCV)', level: 'Intermediate' },
+        { name: 'OpenCV', level: 'Intermediate' },
+        { name: 'Blender (3D Modeling)', level: 'Intermediate' },
       ],
     },
     {
-      category: isEn ? 'Database & Business Integrations' : 'Database & Integrasi Bisnis',
-      description: isEn
-        ? 'Transactional data management, automated payment gateways, and analytical querying'
-        : 'Manajemen data transaksi, payment gateway, dan querying analitik',
-      skills: [
-        { name: 'MySQL Relational Database', level: 'Advanced' },
-        { name: 'Payment Gateway (Xendit)', level: 'Advanced' },
-        { name: 'phpMyAdmin', level: 'Advanced' },
-        { name: 'Spatie Permission (RBAC)', level: 'Advanced' },
-        { name: 'Webhook & Event Listener', level: 'Intermediate' },
-      ],
-    },
-    {
-      category: isEn ? 'Data Science & Artificial Intelligence' : 'Data Science & AI',
+      category: isEn ? 'Data Science & AI' : 'Data Science & AI',
       description: isEn
         ? 'BNSP-certified statistical data analysis and generative AI model implementation'
         : 'Analisis data bersertifikat BNSP dan implementasi model kecerdasan buatan',
       skills: [
         { name: 'Data Analytics (BNSP Certified)', level: 'Certified' },
-        { name: 'Google Gemini & GenAI', level: 'Certified' },
+        { name: 'Generative AI (Gemini)', level: 'Certified' },
         { name: 'Machine Learning (Scikit-Learn)', level: 'Intermediate' },
-        { name: 'Deep Learning (TensorFlow/Keras)', level: 'Intermediate' },
-        { name: 'Data Visualization', level: 'Advanced' },
+        { name: 'Deep Learning (TensorFlow)', level: 'Intermediate' },
       ],
     },
     {
       category: isEn ? 'Developer Tools & Infrastructure' : 'Developer Tools & Infrastruktur',
       description: isEn
-        ? 'Team collaboration toolchains, prototyping, and foundational networking'
-        : 'Toolchain kolaborasi tim, prototyping, dan pemahaman jaringan',
+        ? 'Collaborative version control, UI/UX prototyping, QA testing, and foundational networking'
+        : 'Toolchain kolaborasi, prototyping UI/UX, pengujian otomatis, dan jaringan dasar',
       skills: [
-        { name: 'Git & GitHub Workflow', level: 'Advanced' },
-        { name: 'Figma (UI/UX Prototyping)', level: 'Advanced' },
+        { name: 'Git & GitHub', level: 'Advanced' },
         { name: 'VS Code', level: 'Advanced' },
+        { name: 'Figma (UI/UX Prototyping)', level: 'Advanced' },
+        { name: 'Katalon Studio (Automation Test)', level: 'Intermediate' },
         { name: 'Cisco Networking (CCNA)', level: 'Certified' },
         { name: 'Cybersecurity Fundamentals', level: 'Certified' },
-        { name: 'Katalon Studio (Automation Test)', level: 'Intermediate' },
       ],
     },
   ];

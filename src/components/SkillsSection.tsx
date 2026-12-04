@@ -8,9 +8,9 @@ import { TechIcon } from '@/components/ui/tech-icons';
 const getCategoryIcon = (category: string) => {
   const c = category.toLowerCase();
   if (c.includes('bahasa') || c.includes('programming')) return Terminal;
-  if (c.includes('web')) return Layers;
-  if (c.includes('augmented') || c.includes('3d') || c.includes('spatial')) return Sparkles;
-  if (c.includes('database')) return Database;
+  if (c.includes('frontend') || c.includes('web')) return Layers;
+  if (c.includes('augmented') || c.includes('ar,') || c.includes('3d') || c.includes('spatial')) return Sparkles;
+  if (c.includes('database') || c.includes('backend')) return Database;
   if (c.includes('data') || c.includes('ai') || c.includes('intelligence')) return Cpu;
   return ShieldCheck;
 };
